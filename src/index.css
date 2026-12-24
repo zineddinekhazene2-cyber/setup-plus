@@ -1,0 +1,25 @@
+@import "tailwindcss";
+/* Palette sampled from the reference design */
+@theme {
+  --color-navy: #0b1a3a;
+  --color-navy-2: #14284f;
+  --color-brand: #1d6cf2;
+  --color-brand-soft: #e8f0ff;
+  --color-page: #eef2f9;
+  --color-ink: #0f1b33;
+  --color-muted: #7a8599;
+  --color-line: #e4e9f2;
+  --color-up: #16a34a;
+  --color-down: #dc2626;
+  --color-warn: #d97706;
+}
+body { @apply bg-page text-ink pb-24; font-family: "Tajawal", "Segoe UI", system-ui, sans-serif; }
+input, select { @apply w-full rounded-xl border border-line bg-white p-3 text-ink shadow-sm outline-none focus:border-brand; }
+button { @apply rounded-xl bg-brand px-4 py-3 font-medium text-white shadow-sm transition active:scale-95 disabled:opacity-40; }
+.row { @apply flex items-center justify-between gap-3 rounded-xl bg-white px-4 py-3 shadow-sm tabular-nums; }
+details, article, section { @apply rounded-2xl border border-line bg-white p-4 shadow-sm; }
+.card { @apply rounded-2xl border border-line bg-white p-4 shadow-sm; }
+.badge { @apply rounded-full px-2 py-0.5 text-xs font-medium; }
+.badge-up { @apply bg-green-50 text-up; }
+.badge-down { @apply bg-red-50 text-down; }
+.badge-warn { @apply bg-amber-50 text-warn; }
